@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Vinishu: Bot protection for your website. Invisible, with no CAPTCHA. GDPR-compliant, hosted in the EU, barrier-free, made in Germany. Next to it, a login form without a CAPTCHA. A person types, and the verify call returns valid true, score 98. Then a bot fills out the form in 40 ms and gets valid false, score 2.">
+  <img src="https://raw.githubusercontent.com/vinishu-io/.github/main/profile/banner.svg" width="100%" alt="Vinishu: Bot protection for your website. Invisible, with no CAPTCHA. GDPR-compliant, hosted in the EU, barrier-free, made in Germany. Next to it, a login form without a CAPTCHA. A person types, and the verify call returns valid true, score 98. Then a bot fills out the form in 40 ms and gets valid false, score 2.">
 </p>
 
 Vinishu protects your websites and web apps from bots and automated attacks, GDPR-compliant. The check is [barrier-free](https://vinishu.io/en/bfsg): your users never have to solve a [CAPTCHA](https://vinishu.io/en/captcha-alternative).
